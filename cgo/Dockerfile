@@ -16,7 +16,7 @@ RUN --mount=type=cache,target=/go/pkg/mod/ \
     CGO_ENABLED=1 GOOS=linux  go build -ldflags="-s -w" -o /bin/mck ./cmd/mck/main.go
 
 #编译
-FROM alpine:mck
+FROM alpine:3.25
 WORKDIR /app
 #从第一个镜像里 copy 出来可执行文件
 COPY --from=builder  /bin/mck /app/mck

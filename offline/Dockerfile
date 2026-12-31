@@ -1,6 +1,6 @@
  # syntax=docker/dockerfile:1.0
-ARG GO_VERSION=1.24.0
-ARG ALPINE_VERSION=3.21
+ARG GO_VERSION=1.27.5
+ARG ALPINE_VERSION=3.25
 ARG PLATFORM=amd64
 
 # 使用多平台构建
